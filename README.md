@@ -31,7 +31,6 @@
 - 🏆 **1st Prize Winner** at **SRCAS Hackathon 3.0** (out of 1,100+ teams across India)
 - 🌱 Focused on **Full-Stack Development, Data Structures & Algorithms, Operating Systems, and Cloud Computing**
 - 🤝 Open to collaborating on **AI/ML, Full-Stack Web, and scalable software projects**
-- 🎯 Actively preparing for **On-Campus & Off-Campus Software Engineering Placements**
 
 ---
 
@@ -150,5 +149,5 @@
 ---
 
 <p align="center">⭐ <b>If you like my profile, give it a star!</b> ⭐</p>
-```[cite: 1]
+
 
